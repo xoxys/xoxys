@@ -2,7 +2,7 @@ module github.com/xoxys/xoxys
 
 go 1.27.4
 
-require github.com/mmcdole/gofeed v1.6.0
+require github.com/mmcdole/gofeed v1.7.0
 
 require (
 	github.com/mmcdole/goxpp/v2 v2.0.0 // indirect
