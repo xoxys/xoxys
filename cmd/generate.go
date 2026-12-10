@@ -5,7 +5,7 @@ import (
 	"os"
 	"text/template"
 
-	"github.com/mmcdole/gofeed"
+	"github.com/mmcdole/gofeed/v2"
 )
 
 // Declare type pointer to a template
